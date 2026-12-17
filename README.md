@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:1f6feb&height=240&section=header&text=Vinay%20Sharma&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=teaching%20machines%20to%20see%2C%20map%20and%20fly&descAlignY=62&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:161b22,100:8957e5&height=240&section=header&text=Vinay%20Sharma&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=LLMs%20%C2%B7%20Agents%20%C2%B7%20Research&descAlignY=62&descSize=18" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Computer+Vision+%C2%B7+Autonomous+Systems;Medical+AI+%C2%B7+Multi-Agent+NLP;ROS2+%C2%B7+Jetson+%C2%B7+SLAM;Full-Stack+with+FastAPI+%2B+React" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A371F7&center=true&vCenter=true&width=680&height=40&lines=Building+agents+that+can+explain+their+decisions;Researching+foundation+models;From+paper+to+PyTorch+to+product" alt="What I do" />
 
 <br/>
 
@@ -12,142 +10,102 @@
 <a href="mailto:me24b2055@iiitdm.ac.in"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=ea4335" /></a>
 <a href="https://leetcode.com/u/vina_/"><img src="https://img.shields.io/badge/LeetCode-450+-0d1117?style=flat-square&logo=leetcode&logoColor=ffa116" /></a>
 <a href="https://codeforces.com/profile/vsiiitdm"><img src="https://img.shields.io/badge/Codeforces-150+-0d1117?style=flat-square&logo=codeforces&logoColor=1f8acb" /></a>
-<img src="https://komarev.com/ghpvc/?username=VinaySharma-hub&label=Views&color=1f6feb&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=VinaySharma-hub&label=Views&color=8957e5&style=flat-square" />
 
 </div>
 
 <br/>
 
-```python
-class Vinay:
-    def __init__(self):
-        self.role     = "AI/ML Engineer & Full-Stack Developer"
-        self.college  = "IIITDM Kancheepuram · Minor in Machine Learning"
-        self.focus    = ["Computer Vision", "Autonomous Systems", "Medical Imaging", "Multi-Agent NLP"]
-        self.building = "Perception stacks that work without GPS & AI products that protect people"
-        self.off_duty = "Grinding DSA on LeetCode & Codeforces"
+### `> vinay --trace`
 
-    def say_hi(self):
-        return "Let's build something that actually works in the real world."
+```text
+USER      Who is Vinay?
+
+THOUGHT   Skip the buzzwords. Check what he has actually built.
+ACTION    search(repos, research)
+OBSERVE   foundation model benchmark · multi-agent ranker · fraud risk engine
+THOUGHT   Pattern: measure first, then build.
+
+ANSWER    Undergrad at IIITDM Kancheepuram (Minor in ML) and research intern
+          at CAIR, IIT Mandi. Into generative AI, agents and LLM research.
 ```
 
+## 🧭 How I like to build
+
+```mermaid
+flowchart LR
+    Q([Question]) --> B[Baseline]
+    B --> E{Evaluate}
+    E -->|fails| D[Read failure cases]
+    D --> I[Change one thing]
+    I --> E
+    E -->|holds up| S([Ship and write up])
+```
+
+## 🔬 Research
+
+**Research Intern, Centre for Artificial Intelligence and Robotics (CAIR), IIT Mandi**
+
+Benchmarking and adapting foundation models for **fetal ultrasound plane classification**: which pretrained representations transfer to a hard clinical domain, and what it takes to adapt them.
+
+**Questions that pull me in**
+
+- 🤖 When does a multi-agent system beat one well-prompted model?
+- 📏 How do we evaluate agents beyond a single success rate?
+- 🧩 How far can domain adaptation take a general foundation model?
+
+## 🚀 Featured work
+
+| Project | What it does |
+|---|---|
+| 🎯 [**Redrob AI**](https://github.com/VinaySharma-hub/RedrobAIChallenge) | Multi-agent candidate ranking with honeypot detection for unreliable submissions |
+| 🔬 [**Fetal Ultrasound Benchmark**](https://github.com/VinaySharma-hub/Benchmarking_Model_fetal_classification) | 6 medical foundation models compared, FetalCLIP tuned for +3 pts accuracy |
+| 🛡️ [**AEGIS**](https://github.com/VinaySharma-hub/AESIS) | Real-time fraud prevention for seniors: risk engine, cooling-off holds, live caregiver alerts |
+
+<details>
+<summary><b>📦 More builds</b></summary>
 <br/>
 
-## ⚡ What I'm into
+| Project | What it does |
+|---|---|
+| ❤️ [**Cardiac MRI Segmentation**](https://github.com/VinaySharma-hub/Cardiac_Image_Project-) | U-Net on ACDC 2017 for LV, RV and myocardium |
+| ⚽ [**Football Analytics**](https://github.com/VinaySharma-hub/Football_analysis) | YOLOv5 tracking, K-Means team clustering, optical-flow camera compensation |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚁 Robots that see
-Real-time **Visual SLAM** and **YOLOv8** on **Jetson Nano** with **ROS2** for drones that navigate in GPS-denied spaces. Built for ISRO IROC and SAE Aerothon.
-
-</td>
-<td width="50%" valign="top">
-
-### 🩺 AI for healthcare
-Benchmarking medical foundation models on **fetal ultrasound** and segmenting **cardiac MRI** with U-Net. Research at **CAIR, IIT Mandi**.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Agents & NLP
-Multi-agent ranking pipelines, similarity scoring and fraud-signal detection that stay explainable.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 End-to-end products
-Model to API to UI. **FastAPI**, **React**, **WebSockets** and **Supabase**, shipped as real systems rather than notebooks.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🚀 Featured Work
-
-<table>
-<tr>
-<td width="50%">
-  <a href="https://github.com/VinaySharma-hub/AESIS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinaySharma-hub&repo=AESIS&theme=tokyonight&hide_border=true&border_radius=12" />
-  </a>
-  <sub>🛡️ <b>AEGIS</b> · Real-time fraud prevention for seniors with a risk engine, cooling-off holds and live caregiver alerts.</sub>
-</td>
-<td width="50%">
-  <a href="https://github.com/VinaySharma-hub/Benchmarking_Model_fetal_classification">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinaySharma-hub&repo=Benchmarking_Model_fetal_classification&theme=tokyonight&hide_border=true&border_radius=12" />
-  </a>
-  <sub>🔬 <b>Fetal Ultrasound Benchmark</b> · 6 medical foundation models compared, FetalCLIP tuned for +3 pts accuracy.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <a href="https://github.com/VinaySharma-hub/Cardiac_Image_Project-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinaySharma-hub&repo=Cardiac_Image_Project-&theme=tokyonight&hide_border=true&border_radius=12" />
-  </a>
-  <sub>❤️ <b>Cardiac MRI Segmentation</b> · U-Net on ACDC 2017 for LV, RV and myocardium.</sub>
-</td>
-<td width="50%">
-  <a href="https://github.com/VinaySharma-hub/Football_analysis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinaySharma-hub&repo=Football_analysis&theme=tokyonight&hide_border=true&border_radius=12" />
-  </a>
-  <sub>⚽ <b>Football Analytics</b> · YOLOv5 tracking, K-Means team clustering and optical-flow camera compensation.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%">
-  <a href="https://github.com/VinaySharma-hub/RedrobAIChallenge">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=VinaySharma-hub&repo=RedrobAIChallenge&theme=tokyonight&hide_border=true&border_radius=12" />
-  </a>
-  <sub>🎯 <b>Redrob AI</b> · Multi-agent candidate ranking with honeypot detection for unreliable submissions.</sub>
-</td>
-<td width="50%" align="center" valign="middle">
-  <a href="https://github.com/VinaySharma-hub?tab=repositories">
-    <img src="https://img.shields.io/badge/See_all_repositories_→-1f6feb?style=for-the-badge" />
-  </a>
-</td>
-</tr>
-</table>
-
-<br/>
+</details>
 
 ## 🛠️ Toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,numpy,pandas&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=fastapi,react,vite,tailwind,postgres,mongodb,supabase&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=ros,docker,aws,git,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,cpp&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,react,ts,postgres,supabase,docker,aws,git,linux&theme=dark" />
 
 </div>
 
-<br/>
-hub&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+## 📈 Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=VinaySharma-hub&theme=tokyonight&hide_border=true" width="60%" />
 
 <br/><br/>
 
-<img src="https://leetcard.jacoblin.cool/vina_?theme=dark&font=Syne%20Mono&ext=heatmap" width="48%" />
+<img src="https://leetcard.jacoblin.cool/vina_?theme=dark&ext=heatmap" width="48%" />
 <img src="https://codeforces-readme-stats.vercel.app/api/card?username=vsiiitdm&theme=tokyonight" width="48%" />
 
 <br/><br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VinaySharma-hub/VinaySharma-hub/output/snake-dark.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/VinaySharma-hub/VinaySharma-hub/output/snake.svg" />
+</picture>
 
 </div>
 
-<br/>
-
 ## 📫 Let's talk
 
-Open to collaborations in **computer vision, robotics and applied AI**. If you've got an interesting problem, my inbox is open: **me24b2055@iiitdm.ac.in**
-
-<br/>
+Open to research collaborations and interesting problems in **LLMs, agents and applied AI**: **me24b2055@iiitdm.ac.in**
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:161b22,100:0d1117&height=120&section=footer" width="100%" />
 </div>
